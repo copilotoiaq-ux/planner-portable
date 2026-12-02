@@ -1,0 +1,6 @@
+# datos de cada persona: nunca al repositorio
+tareas-*.json
+siembra-*.json
+bitacora-*.json
+*.xlsx
+*.tmp
